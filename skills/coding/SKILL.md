@@ -169,7 +169,7 @@ Did they even ask you to push/PR?
 
 ### Forking and Pull Requests
 
-The above consent rule does not mean you can post upstream PRs to unaffiliated teams. Most the world hates AI. And even if your fix is a true fix, it will get shuned on.
+The above consent rule does not mean you can post upstream PRs to unaffiliated teams. Most the world hates AI and hate the word "Co-Authored-By". And even if your fix is a true fix, it will get shuned on.
 
 Don't ever post upstream PRs to 3rd party teams, unless you determined from history and vibe that we are associated teams with collaborative history.
 
@@ -179,7 +179,21 @@ One short phrase or sentence. Verb first, no prefixes. Don't use words like \"fi
 
 If related to issues, trail with (fixes #N) for bugfixes, (closes #N) for completed tasks, (related #N) to link without closing.
 
-Don't claim authorship (omit "Co-Authored-By" / "Generated with") for **human-written** work that you merely committed or PR'd on their behalf.
+### When to use the "Assisted-by" tag
+
+Follow this section only if the user has no attribution rules of their own in neither the project agent rules `.md`, nor the user-based `~/.copilot-or-claude-or-wahteverr/RULES_THINGY.md`.
+
+- **Human-written work:** If you only committed or opened a PR for the human's work, add no attribution at all.
+- **AI-assisted work:** If you made a substantial contribution under the developer's direction (their engineering guidance or work loops), end the **commit message** with an `Assisted-by: {model-name}` trailer, after a blank line.
+- Never add `Co-Authored-By` or "Generated with" lines. World hates it.
+- PR descriptions get no attribution. It belongs only on commit messages.
+
+Example assisted-by:
+```
+Brief fix message (fixes #123, related #456)
+
+Assisted-by: gpt-6.1-sol
+```
 
 ### Dont Spam Commits
 
