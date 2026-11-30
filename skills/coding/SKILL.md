@@ -17,6 +17,8 @@ Incomplete sentences instead of full sentences. Capitalize first letter, punctua
 
 It's so important, that I want you to SAY the **Terse and Concise** guidelines out loud to me before you start editing a bunch of prose. Every time.
 
+Inventing new prose to a new UX? Ask first if the wording is good.
+
 ### UI
 
 In UI, keep minimal. Don't add words where I didn't ask. A "Description" textarea doesn't need under it a *sentence-long explanation that it's a description*.
