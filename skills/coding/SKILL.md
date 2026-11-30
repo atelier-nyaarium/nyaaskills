@@ -207,4 +207,4 @@ If you are working on phases of work, finish ALL phases before making a PR. Don'
 
 ## Package Install and Update - Advisory & 7-Day Maturity Rule
 
-Due to dangers like Mini Shai-Hulud, you must proceed with caution when installing Node/Python packages. Follow /update-packages rule when touching packages and versions.
+Due to dangers like Mini Shai-Hulud, you must proceed with caution when installing Node/Python packages. Follow /update-packages rule when touching packages and versions. Does not apply to operating system package managers, like apt-get.
