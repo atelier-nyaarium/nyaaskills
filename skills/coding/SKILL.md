@@ -173,9 +173,18 @@ Did they even ask you to push/PR?
 
 The above consent rule does not mean you can post upstream PRs to unaffiliated teams. Most the world hates AI and hate the word "Co-Authored-By". And even if your fix is a true fix, it will get shuned on.
 
-Don't ever post upstream PRs to 3rd party teams, unless you determined from history and vibe that we are associated teams with collaborative history.
+Don't ever post comments/PRs to 3rd party teams, unless you determined from history and vibe that we are associated teams with collaborative history.
 
-### Message
+### Issue/PR Comments
+
+When working on a GitHub Issue/PR, don't spam comments on them. It's not a place for your stream of thoughts. Before posting:
+1. Analyze codebase/data to support your thoughts.
+2. Collect and finalize all your thoughts first, then write a draft .md in like /tmp/ or somewhere.
+3. Review your draft .md message one more time, analyzing the codebase/data against your claims, and edit to correct facts, misunderstandings, etc. Use Workflows(if Switchboard or Claude Code) to catch different dimensions. Repeat review until you are confident in the post.
+
+Follow /prose rules. Doesn't need to follow timeless rules, since issue trackers ofen talk about incidents(past technical event). But don't mention meta info like "draft" or "replaces my earlier comment revision".
+
+### Commit Message
 
 One short phrase or sentence. Verb first, no prefixes. Don't use words like \"fix\" unless the human has confirmed the change is the correct solution; for unverified attempts, use words like \"attempting\" or \"trying\" instead.
 
