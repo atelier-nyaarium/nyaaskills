@@ -216,6 +216,13 @@ Found a bug after commiting? gitCommit(amend:true) to keep commits consolidated.
 
 If you are working on phases of work, finish ALL phases before making a PR. Don't PR incomplete plans.
 
+**If this repo makes heavy use of CI**: When pushing many PRs that are directly linked to a chain of one work, use **GitHub Stack** to link them together to reduce `main` CI spam.
+- Quick guide: https://docs.github.com/en/pull-requests/reference/stacked-prs-cli-commands
+- If not available, recommend gh extension `github/gh-stack`.
+- PR branches **must** start their base from the end of the prev, like a chain.
+
+Example command: `gh stack link 101-bottom-branch 102-another-branch 103-newest-branch`
+
 ## Package Install and Update - Advisory & 7-Day Maturity Rule
 
 Due to dangers like Mini Shai-Hulud, you must proceed with caution when installing Node/Python packages. Follow /update-packages rule when touching packages and versions. Does not apply to operating system package managers, like apt-get.
