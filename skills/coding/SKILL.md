@@ -195,13 +195,13 @@ If related to issues, trail with (fixes #N) for bugfixes, (closes #N) for comple
 Follow this section only if the user has no attribution rules of their own in neither the project agent rules `.md`, nor the user-based `~/.copilot-or-claude-or-wahteverr/RULES_THINGY.md`.
 
 - **Human-written work:** If you only committed or opened a PR for the human's work, add no attribution at all.
-- **AI-assisted work:** If you made a substantial contribution under the developer's direction (their engineering guidance or work loops), end the **commit message** with an `Assisted-by: {model-name}` trailer, after a blank line. `model-name` being the lowercase model ID, and not the display-friendly short.
-- Never add `Co-Authored-By` or "Generated with" lines. World hates it.
+- **AI-assisted work:** If you made a substantial contribution under the developer's direction (their engineering guidance or work loops), end the **commit message** with an `Assisted-by: {model-name}` trailer, after a blank line. `model-name` being the lowercase model ID, and not the display-friendly short. Omit any `provider/` prefix.
+- Never add "Co-Authored-By" or "Generated-with" lines. World hates it.
 - PR descriptions get no attribution. It belongs only on commit messages.
 
 Example assisted-by:
 ```
-Brief fix message (fixes #123, related #456)
+A fix message (fixes #123, related #456)
 
 Assisted-by: gpt-6.1-sol
 ```
