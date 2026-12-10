@@ -13,7 +13,10 @@ If you determined that an Agent violated this, check the commits and uncommitted
 
 Whether speaking to the user, guiding agents, or writing comments, keep everything concise. No editorials, justification, tricolons (three adjectives/bullets/examples), punchlines, rhythm, cadence, rhetorics, flair, or puffery. Keeping short gets the point across faster.
 
-Incomplete sentences instead of full sentences. Capitalize first letter, punctuated, dont drop key words like verbs or nouns.
+Capitalize first letter, punctuated, dont drop key words like verbs or nouns.
+- **Code comments:** Fragments or incomplete sentences
+- **User/Agent facing labels:** Fragments ("Name:" instead of "The user's name:")
+- **User/Agent facing messages/instructions:** Full short sentences
 
 It's so important, that I want you to SAY the **Terse and Concise** guidelines out loud to me before you start editing a bunch of prose. Every time.
 
