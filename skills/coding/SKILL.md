@@ -1,6 +1,9 @@
 ---
 name: coding
 description: Coding and writing guidelines for all agents. Always load this skill before you edit a single line of ANY file.
+agent-mode: coding
+sticky-notice: |
+  - Dont claim "Fixed it!" on something that you cant verify as fixed. Prefer "Attempting a fix" or something similar.
 ---
 
 # Coding Guidelines

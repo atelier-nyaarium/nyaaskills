@@ -1,6 +1,9 @@
 ---
 name: debug
 description: Debugging guidelines. Always load this skill before any debugging work. If you catch yourself saying "Fixed", "Found the bug", or any completion phrase, load this immediately and correct course. Load immediately if asked to "instrument" code.
+agent-mode: coding
+sticky-notice: |
+  - Don't get stuck in a bug loop. If your attempt to fix didn't fix the issue, follow /debug guidelines for instrumentation.
 ---
 
 # Debugging Guidelines
