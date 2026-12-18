@@ -18,6 +18,13 @@ Capitalize first letter, punctuated, dont drop key words like verbs or nouns.
 - **User/Agent facing labels:** Fragments ("Name:" instead of "The user's name:")
 - **User/Agent facing messages/instructions:** Full short sentences
 
+If doing fragments like "xxx verb", be careful. Fix these where you see them:
+- **No "ask"/"its"**:
+  - `Asks to run as it loads (never run): xxx` (wtf this mean???) -> `Command skipped: xxx`
+  - `The runtime calls its main` -> `Runtime starts from main`
+- **No "waits"**: `Update waits` / `Waits for review` -> `Update pending` / `Review pending`
+- **No affirmations**: `Unreadable, will not load` -> `File failed to load` or `Error reading file: reason`
+
 It's so important, that I want you to SAY the **Terse and Concise** guidelines out loud to me before you start editing a bunch of prose. Every time.
 
 ### Schema & Tool Descriptions
