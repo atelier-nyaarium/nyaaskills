@@ -41,6 +41,7 @@ const OutputSchema = z.object({
 
 export const cycleAppendItems = {
 	name: "cycleAppendItems",
+	readOnly: false,
 	title: "cycle-append-items",
 	description: `
 Append items to a running items-mode queue. Use to load a large job in chunks, or to add work discovered mid-run. With \`dedupe\`, only items not already queued are added. Safe to interleave with stepping.

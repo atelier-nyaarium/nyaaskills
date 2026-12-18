@@ -32,6 +32,7 @@ const OutputSchema = z.object({
 
 export const cycleStatus = {
 	name: "cycleStatus",
+	readOnly: true,
 	title: "cycle-status",
 	description: `
 Report where a plan is in its cycle without mutating anything: current step, index, lap, and status. Use this to resume, or to tell whether a cycle finished, stopped, or stalled.

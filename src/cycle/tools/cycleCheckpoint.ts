@@ -115,6 +115,7 @@ const OutputSchema = z.object({
 
 export const cycleCheckpoint = {
 	name: "cycleCheckpoint",
+	readOnly: false,
 	title: "cycle-checkpoint",
 	description: `
 The end-of-lap decision, made after the last step. Give a \`title\` headline, a \`summary\`, and one \`decision\` (loop, done, or critical-stop). A finished run is not over until \`done\` is called; include \`full\` (markdown report) on done and critical-stop when you have one.

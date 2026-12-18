@@ -9,6 +9,8 @@ export interface McpTool {
 	name: string;
 	title: string;
 	description: string;
+	/** Its `readOnlyHint`. */
+	readOnly: boolean;
 	operation?: string;
 	schema: z.ZodObject<z.ZodRawShape>;
 	handler: (cwd: string, args: Record<string, unknown>) => Promise<unknown>;
@@ -26,6 +28,7 @@ function registerTool(tool: McpTool) {
 			title: tool.title,
 			description: tool.description,
 			inputSchema: tool.schema.shape,
+			annotations: { readOnlyHint: tool.readOnly },
 		},
 		async (args) => {
 			try {
@@ -57,7 +60,7 @@ function registerTool(tool: McpTool) {
 	);
 }
 
-for (const tool of toolsCycle) {
+for (const tool of toolsCycle satisfies Omit<McpTool, "handler">[]) {
 	registerTool(tool as McpTool);
 }
 

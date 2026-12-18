@@ -121,6 +121,7 @@ const OutputSchema = z.object({
 
 export const cycleStartPlan = {
 	name: "cycleStartPlan",
+	readOnly: false,
 	title: "cycle-start-plan",
 	description: `
 Start cycles on a plan file. you drive the plan .md and decide how to split the work into phases.

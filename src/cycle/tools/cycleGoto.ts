@@ -38,6 +38,7 @@ const OutputSchema = z.object({
 
 export const cycleGoto = {
 	name: "cycleGoto",
+	readOnly: false,
 	title: "cycle-goto",
 	description: `
 Jump to a named step when you are leaving the normal path: redo a step, skip ahead, or recover when the current step has vanished from the definition. This is NOT normal forward progress. Also reopens a done or stopped cycle. Optionally resets the lap counter.

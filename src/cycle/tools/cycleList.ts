@@ -15,6 +15,7 @@ const OutputSchema = z.object({
 
 export const cycleList = {
 	name: "cycleList",
+	readOnly: true,
 	title: "cycle-list",
 	description: `
 List the cycle definitions available in the nyaaskills cycles library, with each one's steps.

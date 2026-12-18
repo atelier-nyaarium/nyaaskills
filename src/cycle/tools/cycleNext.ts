@@ -43,6 +43,7 @@ const OutputSchema = z.object({
 
 export const cycleNext = {
 	name: "cycleNext",
+	readOnly: false,
 	title: "cycle-next",
 	description: `
 Conclude the step you just finished and advance to the next. Do the current step's work, then call this with \`completed\` set to that step's name. This is the normal way forward.

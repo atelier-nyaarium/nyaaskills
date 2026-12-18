@@ -91,6 +91,7 @@ const OutputSchema = z.object({
 
 export const cycleStartItems = {
 	name: "cycleStartItems",
+	readOnly: false,
 	title: "cycle-start-items",
 	description: `
 Start cycles over an explicit work queue (items mode). You give an ordered item list and a per-item spec; the cycle runs once per batch of items and progress is tracked item by item, so a long job survives compaction and resumes.
